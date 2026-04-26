@@ -19,8 +19,6 @@ test ('TD negative aut test', async ({ page })=> {
     // const password = page.locator('#password')
     // const signInButton = page.locator('[data-name="signIn-button"]')
     // const errorPopup = page.locator ('[data-name="authorizationError-popup"]')
-    //
-    //
     // await username.fill ('user3');
     // await password.fill ('hbcvhdbvhdfvbhdf');
     // await signInButton.click ();
